@@ -191,7 +191,12 @@ func _on_reset_pressed() -> void:
 func _on_quit_pressed() -> void:
 	get_tree().quit()
 
+func _process(_delta):
+	if Input.is_action_just_pressed("send"):
+		calculate_score()
 
+func calculate_score():
+	pass
 ## When we click on a button - check if it is a disabled button and if left or right click
 func _on_grid_container_gui_input(event: InputEvent, button: Button) -> void:
 	if event is InputEventMouseButton and event.pressed:
