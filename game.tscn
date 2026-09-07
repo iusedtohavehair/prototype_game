@@ -2,8 +2,12 @@
 
 [ext_resource type="Script" uid="uid://ni6aivviddsp" path="res://scripts/game.gd" id="1_80nbo"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_80nbo"]
+font_size = 32
+
 [node name="game_infinite_grid" type="Control" unique_id=1078375617]
 layout_mode = 3
+anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -44,6 +48,33 @@ offset_top = 66.0
 offset_right = 1862.0
 offset_bottom = 129.0
 text = "Give up..."
+
+[node name="sends" type="Label" parent="." unique_id=528826537]
+layout_mode = 0
+offset_left = 479.0
+offset_top = 39.0
+offset_right = 743.0
+offset_bottom = 158.0
+text = "SENDS : 4"
+label_settings = SubResource("LabelSettings_80nbo")
+
+[node name="clics" type="Label" parent="." unique_id=560237911]
+layout_mode = 0
+offset_left = 479.0
+offset_top = 110.0
+offset_right = 743.0
+offset_bottom = 229.0
+text = "CLICKS : 4"
+label_settings = SubResource("LabelSettings_80nbo")
+
+[node name="score" type="Label" parent="." unique_id=292009211]
+layout_mode = 0
+offset_left = 1147.0
+offset_top = 47.0
+offset_right = 1411.0
+offset_bottom = 166.0
+text = "SCORE : 44"
+label_settings = SubResource("LabelSettings_80nbo")
 
 [connection signal="gui_input" from="CenterContainer/GridContainer" to="." method="_on_grid_container_gui_input"]
 [connection signal="pressed" from="reset" to="." method="_on_reset_pressed"]
